@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-欢迎大家加入TYENEE AI
+欢迎大家来到TYENEE AI
